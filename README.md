@@ -14,6 +14,7 @@ This program is an automated security audit tool made for Ubuntu 24.04 LTS. It i
 - Programming in Python
 - Progamming logic and functions
 - Use of functions
+- Use of OOP
 - Use of exceptions
 
 ## Usage
