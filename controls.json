@@ -1,0 +1,492 @@
+[
+	{
+    		"id": "1.1.1.1",
+    		"level": "1",
+    		"name": "Ensure cramfs kernel module is not available",
+    		"command": "script_1.1.1.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.1.1.9",
+    		"level": "2",
+    		"name": "Ensure usb-storage kernel module is not available",
+    		"command": "script_1.1.1.9.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.1.2.1.2",
+    		"level": "1",
+    		"name": "Ensure nodev option set on /tmp partition",
+    		"command": "script_1.1.2.1.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.1.2.1.4",
+    		"level": "1",
+    		"name": "Ensure noexec option set on /tmp partition",
+    		"command": "script_1.1.2.1.4.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.3.1.1",
+    		"level": "1",
+    		"name": "Ensure AppArmor is installed",
+    		"command": "script_1.3.1.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.3.1.4",
+    		"level": "2",
+    		"name": "Ensure all AppArmor Profiles are enforcing",
+    		"command": "script_1.3.1.4.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.4.2",
+    		"level": "1",
+    		"name": "Ensure access to bootloader config is configured",
+    		"command": "script_1.4.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.5.1",
+    		"level": "1",
+    		"name": "Ensure address space layout randomization is enabled",
+    		"command": "script_1.5.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.5.3",
+    		"level": "1",
+    		"name": "Ensure core dumps are restricted",
+    		"command": "script_1.5.3.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "1.6.4",
+    		"level": "1",
+    		"name": "Ensure access to /etc/motd is configured",
+    		"command": "script_1.6.4.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.2",
+    		"level": "2",
+    		"name": "Ensure avahi daemon services are not in use",
+    		"command": "script_2.1.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.6",
+    		"level": "1",
+    		"name": "Ensure ftp server services are not in use",
+    		"command": "script_2.1.6.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.9",
+    		"level": "1",
+    		"name": "Ensure network file system services are not in use",
+    		"command": "script_2.1.9.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.10",
+    		"level": "1",
+    		"name": "Ensure nis server services are not in use",
+    		"command": "script_2.1.10.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.11",
+    		"level": "2",
+    		"name": "Ensure print server services are not in use",
+    		"command": "script_2.1.11.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.14",
+    		"level": "1",
+    		"name": "Ensure samba file server services are not in use",
+    		"command": "script_2.1.14.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.15",
+    		"level": "1",
+    		"name": "Ensure snmp services are not in use",
+    		"command": "script_2.1.15.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.16",
+    		"level": "1",
+    		"name": "Ensure tftp server services are not in use",
+    		"command": "script_2.1.16.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.18",
+    		"level": "1",
+    		"name": "Ensure web server services are not in use",
+    		"command": "script_2.1.18.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "2.1.20",
+    		"level": "2",
+    		"name": "Ensure X window server services are not in use",
+    		"command": "script_2.1.20.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.1.2",
+    		"level": "1",
+    		"name": "Ensure wireless interfaces are disabled",
+    		"command": "script_3.1.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.1.3",
+    		"level": "2",
+    		"name": "Ensure bluetooth services are not in use",
+    		"command": "script_3.1.3.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.2.1",
+    		"level": "2",
+    		"name": "Ensure dccp kernel module is not available",
+    		"command": "script_3.2.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.2.2",
+    		"level": "2",
+    		"name": "Ensure tipc kernel module is not available",
+    		"command": "script_3.2.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.2.3",
+    		"level": "2",
+    		"name": "Ensure rds kernel module is not available",
+    		"command": "script_3.2.3.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.2.4",
+    		"level": "2",
+    		"name": "Ensure sctp kernel module is not available",
+    		"command": "script_3.2.4.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.3.1",
+    		"level": "1",
+    		"name": "Ensure ip forwarding is disabled",
+    		"command": "script_3.3.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.3.7",
+    		"level": "1",
+    		"name": "Ensure reverse path filtering is enabled",
+    		"command": "script_3.3.7.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.3.8",
+    		"level": "1",
+    		"name": "Ensure source routed packets are not accepted",
+    		"command": "script_3.3.8.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "3.3.10",
+    		"level": "1",
+    		"name": "Ensure tcp syn cookies is enabled",
+    		"command": "script_3.3.10.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.1.1",
+    		"level": "1",
+    		"name": "Ensure a single firewall configuration utility is in use",
+    		"command": "script_4.1.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.2.1",
+    		"level": "1",
+    		"name": "Ensure ufw is installed",
+    		"command": "script_4.2.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.2.2",
+    		"level": "1",
+    		"name": "Ensure iptables-persistent is not installed with ufw",
+    		"command": "script_4.2.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.2.3",
+    		"level": "1",
+    		"name": "Ensure ufw service is enabled",
+    		"command": "script_4.2.3.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.2.4",
+    		"level": "1",
+    		"name": "Ensure ufw loopback traffic is configured",
+    		"command": "script_4.2.4.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.2.5",
+    		"level": "1",
+    		"name": "Ensure ufw outbound connections are configured",
+    		"command": "script_4.2.5.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.2.6",
+    		"level": "1",
+    		"name": "Ensure ufw firewall rules exist for all open ports",
+    		"command": "script_4.2.6.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.2.7",
+    		"level": "1",
+    		"name": "Ensure ufw default deny firewall policy",
+    		"command": "script_4.2.7.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.3.2",
+    		"level": "1",
+    		"name": "Ensure ufw is uninstalled or disabled with nftables",
+    		"command": "script_4.3.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "4.4.1.1",
+    		"level": "1",
+    		"name": "Ensure iptables packages are installed",
+    		"command": "script_4.4.1.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.1.1",
+    		"level": "1",
+    		"name": "Ensure permissions on /etc/ssh/sshd_config are configured",
+    		"command": "script_5.1.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.1.4",
+    		"level": "1",
+    		"name": "Ensure sshd access is configured",
+    		"command": "script_5.1.4.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.1.8",
+    		"level": "2",
+    		"name": "Ensure sshd DisableForwarding is enabled",
+    		"command": "script_5.1.8.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.1.10",
+    		"level": "1",
+    		"name": "Ensure sshd HostbasedAuthentication is disabled",
+    		"command": "script_5.1.10.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.1.19",
+    		"level": "1",
+    		"name": "Ensure sshd PermitEmptyPasswords is disabled",
+    		"command": "script_5.1.19.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.1.20",
+    		"level": "1",
+    		"name": "Ensure sshd PermitRootLogin is disabled",
+    		"command": "script_5.1.20.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.1.22",
+    		"level": "1",
+    		"name": "Ensure sshd UsePAM is enabled",
+    		"command": "script_5.1.22.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.2.1",
+    		"level": "1",
+    		"name": "Ensure sudo is installed",
+    		"command": "script_5.2.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.2.3",
+    		"level": "1",
+    		"name": "Ensure sudo log file exists",
+    		"command": "script_5.2.3.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "5.2.7",
+    		"level": "1",
+    		"name": "Ensure access to the su command is restricted",
+    		"command": "script_5.2.7.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.1.1.1",
+    		"level": "1",
+    		"name": "Ensure journald service is enabled and active",
+    		"command": "script_6.1.1.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.1.1.4",
+    		"level": "1",
+    		"name": "Ensure only one logging system is in use",
+    		"command": "script_6.1.1.4.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.1.3.1",
+    		"level": "1",
+    		"name": "Ensure rsyslog is installed",
+    		"command": "script_6.1.3.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.1.2.4",
+    		"level": "1",
+    		"name": "Ensure journald Storage is configured",
+    		"command": "script_6.1.2.4.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.1.3.2",
+    		"level": "1",
+    		"name": "Ensure rsyslog service is enabled and active",
+    		"command": "script_6.1.3.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.1.4.1",
+    		"level": "1",
+    		"name": "Ensure access to all logfiles has been configured",
+    		"command": "script_6.1.4.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.2.1.1",
+    		"level": "2",
+    		"name": "Ensure auditd packages are installed",
+    		"command": "script_6.2.1.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.2.1.2",
+    		"level": "2",
+    		"name": "Ensure auditd service is enabled and active",
+    		"command": "script_6.2.1.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.2.2.2",
+    		"level": "2",
+    		"name": "Ensure audit logs are not automatically deleted",
+    		"command": "script_6.2.2.2.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "6.2.3.20",
+    		"level": "2",
+    		"name": "Ensure the audit configuration is immutable",
+    		"command": "script_6.2.3.20.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.1.1",
+    		"level": "1",
+    		"name": "Ensure permissions on /etc/passwd are configured",
+    		"command": "script_7.1.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.1.3",
+    		"level": "1",
+    		"name": "Ensure permissions on /etc/group are configured",
+    		"command": "script_7.1.3.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.1.5",
+    		"level": "1",
+    		"name": "Ensure permissions on /etc/shadow are configured",
+    		"command": "script_7.1.5.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.1.9",
+    		"level": "1",
+    		"name": "Ensure permissions on /etc/shells are configured",
+    		"command": "script_7.1.9.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.1.11",
+    		"level": "1",
+    		"name": "Ensure world writable files and directories are secured",
+    		"command": "script_7.1.11.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.1.12",
+    		"level": "1",
+    		"name": "Ensure no files or directories without an owner and a group exist",
+    		"command": "script_7.1.12.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.2.1",
+    		"level": "1",
+    		"name": "Ensure accounts in /etc/passwd use shadowed passwords",
+    		"command": "script_7.2.1.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.2.5",
+    		"level": "1",
+    		"name": "Ensure no duplicate UIDs exist",
+    		"command": "script_7.2.5.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.2.6",
+    		"level": "1",
+    		"name": "Ensure no duplicate GIDs exist",
+    		"command": "script_7.2.6.sh",
+    		"expected": "PASS"
+	},
+	{
+    		"id": "7.2.9",
+    		"level": "1",
+    		"name": "Ensure local interactive user home directories are configured",
+    		"command": "script_7.2.9.sh",
+    		"expected": "PASS"
+	}
+]
